@@ -13,4 +13,4 @@ AI Agents · LLMs · Three.js · Go
 🏁 15th — All-Russian MTS Hackathon
 
 ### Find me
-[Portfolio](YOUR_PORTFOLIO_URL) · [Telegram](YOUR_TELEGRAM_URL)
+[Portfolio](https://khleonidportfolio.netlify.app/) · [Telegram](https://t.me/khleonid)
